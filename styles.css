@@ -181,6 +181,14 @@ h1 {
   line-height: 1.68;
 }
 
+.introduction p {
+  margin: 0;
+}
+
+.introduction p + p {
+  margin-top: 0.6em;
+}
+
 .projects-link {
   display: inline-flex;
   align-items: center;
@@ -380,6 +388,32 @@ h1 {
 
 .antilego-preview img {
   object-fit: contain;
+}
+
+.company-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+}
+
+.company-preview-dark {
+  background: #080c15;
+}
+
+.project-preview.company-preview img {
+  width: 62%;
+  height: 36%;
+  object-fit: contain;
+  transform: none;
+}
+
+.company-preview-pair {
+  gap: 8%;
+}
+
+.project-preview.company-preview-pair img {
+  width: 31%;
 }
 
 .project-copy {
