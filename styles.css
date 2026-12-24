@@ -446,13 +446,6 @@ h1 {
   line-height: 1.03;
 }
 
-.case-intro > p:last-child {
-  max-width: 680px;
-  color: var(--muted);
-  font-size: clamp(1.05rem, 2vw, 1.3rem);
-  line-height: 1.6;
-}
-
 .case-image {
   margin: 0;
 }
@@ -481,10 +474,22 @@ h1 {
   height: auto;
 }
 
-.case-image figcaption {
-  margin-top: 10px;
+.case-context {
+  max-width: 720px;
+  margin-top: 26px;
   color: var(--muted);
-  font-size: 0.875rem;
+  line-height: 1.65;
+}
+
+.case-context p {
+  margin: 0;
+}
+
+.case-context .case-summary {
+  margin-top: 14px;
+  color: var(--ink);
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+  font-weight: 600;
 }
 
 .case-metrics {
