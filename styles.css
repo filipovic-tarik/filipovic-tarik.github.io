@@ -408,14 +408,6 @@ h1 {
   transform: none;
 }
 
-.company-preview-pair {
-  gap: 8%;
-}
-
-.project-preview.company-preview-pair img {
-  width: 31%;
-}
-
 .company-card {
   text-decoration: none;
 }
@@ -474,9 +466,19 @@ h1 {
   background: var(--surface);
 }
 
-.case-image-product img {
-  object-fit: contain;
-  padding: clamp(12px, 3vw, 40px);
+.case-brand {
+  display: grid;
+  place-items: center;
+  min-height: clamp(150px, 24vw, 280px);
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+}
+
+.case-brand img {
+  width: min(65%, 270px);
+  height: auto;
 }
 
 .case-image figcaption {
