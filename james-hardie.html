@@ -23,7 +23,7 @@
         <header class="case-intro">
           <p class="eyebrow">James Hardie · Northwestern client project</p>
           <h1>Production schedule tracking</h1>
-          <p>I built a dashboard that showed where production fell behind schedule by machine, line, plant, and product.</p>
+          <p>I built a dashboard that showed where production fell behind schedule and a model that predicted whether future schedules were feasible.</p>
         </header>
 
         <figure class="case-image">
@@ -41,8 +41,8 @@
             <p>I built a Python pipeline that automatically matched schedules from SAP APO to actual production records. I used the matched records to report schedule adherence by machine, production line, plant, and SKU.</p>
           </section>
           <section>
-            <h2>Investigating missed targets</h2>
-            <p>I used a random forest to predict schedule adherence and identify factors associated with missed targets. The dashboard let users see where production fell behind plan and narrow down which records to investigate.</p>
+            <h2>Predicting schedule feasibility</h2>
+            <p>I trained a random forest, which combines multiple decision trees, on historical schedule adherence to predict whether future production schedules could be met. I also used it to identify factors associated with missed targets.</p>
           </section>
         </div>
       </article>
