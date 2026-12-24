@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="I improved the features used by three clinical models, helping raise guideline-level AUC from 0.675 to 0.726." />
+    <title>Cohere Health | Tarik Filipovic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=10" />
+  </head>
+  <body>
+    <header class="site-header case-header">
+      <a class="wordmark" href="index.html">Tarik Filipovic</a>
+      <nav aria-label="Portfolio navigation">
+        <a href="index.html#projects">All projects</a>
+      </nav>
+    </header>
+
+    <main class="case-study">
+      <article>
+        <header class="case-intro">
+          <p class="eyebrow">Cohere Health · Machine learning internship</p>
+          <h1>Prior authorization model development</h1>
+          <p>I improved the features used by three clinical models, helping raise guideline-level AUC from 0.675 to 0.726.</p>
+        </header>
+
+        <figure class="case-image case-image-product">
+          <img src="assets/companies/cohere-platform.avif" alt="Public Cohere Health product illustration showing sample authorization screens" />
+          <figcaption>Public product illustration from <a href="https://www.coherehealth.com/decision">Cohere Health</a></figcaption>
+        </figure>
+
+        <dl class="case-metrics">
+          <div><dt>guideline-level AUC after feature improvements</dt><dd>0.675 to 0.726</dd></div>
+          <div><dt>AUC for the ensemble model</dt><dd>0.737</dd></div>
+        </dl>
+
+        <div class="case-body">
+          <section>
+            <h2>Improving model inputs</h2>
+            <p>I updated features for three indication-level models used in prior authorization for epidural steroid injections. I combined standardized clinical terminology, findings extracted from medical text, and claims history to give the models more relevant inputs.</p>
+          </section>
+          <section>
+            <h2>Building the ensemble</h2>
+            <p>I built a guideline-level ensemble in AWS SageMaker using data stored in Amazon S3. I aligned the model’s decision logic with CMS coverage criteria and used AUC to evaluate how well the model distinguished between cases.</p>
+          </section>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      <span>© 2026 Tarik Filipovic</span>
+      <a href="index.html#projects">Back to projects</a>
+    </footer>
+  </body>
+</html>

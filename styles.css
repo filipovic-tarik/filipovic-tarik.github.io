@@ -416,6 +416,117 @@ h1 {
   width: 31%;
 }
 
+.company-card {
+  text-decoration: none;
+}
+
+.company-card:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.company-card .project-action {
+  margin-top: 24px;
+  color: #2d659d;
+}
+
+.company-card:hover .project-action,
+.company-card:focus-visible .project-action {
+  text-decoration: underline;
+}
+
+.case-header {
+  gap: 16px;
+}
+
+.case-study {
+  padding-block: clamp(44px, 7vw, 96px);
+}
+
+.case-intro {
+  max-width: 850px;
+  margin-bottom: 36px;
+}
+
+.case-intro h1 {
+  max-width: none;
+  font-size: clamp(2.35rem, 6vw, 5.25rem);
+  line-height: 1.03;
+}
+
+.case-intro > p:last-child {
+  max-width: 680px;
+  color: var(--muted);
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
+  line-height: 1.6;
+}
+
+.case-image {
+  margin: 0;
+}
+
+.case-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 8;
+  object-fit: cover;
+  border-radius: 16px;
+  background: var(--surface);
+}
+
+.case-image-product img {
+  object-fit: contain;
+  padding: clamp(12px, 3vw, 40px);
+}
+
+.case-image figcaption {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.case-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 20px 32px;
+  margin: 40px 0;
+  padding: 24px 0;
+  border-block: 1px solid var(--line);
+}
+
+.case-metrics > div {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 6px;
+}
+
+.case-metrics dd {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(1.6rem, 4vw, 2.6rem);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+}
+
+.case-metrics dt,
+.case-body p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.case-body {
+  max-width: 720px;
+}
+
+.case-body section + section {
+  margin-top: 32px;
+}
+
+.case-body h2 {
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  letter-spacing: -0.035em;
+}
+
 .project-copy {
   display: flex;
   flex: 1;
